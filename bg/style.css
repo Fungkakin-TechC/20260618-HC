@@ -1,0 +1,15 @@
+@charset "UTF-8";
+/* body{
+    background-color: rgba(67, 255, 221, 0.634);
+} */
+.bg-lightgray {
+  background-color: #752828;
+}
+
+.bg-yellow {
+  background-color: yellow;
+}
+
+.bg-transparent {
+  background-color: rgba(41, 179, 198, 0.2);
+}
